@@ -4,7 +4,9 @@ Version: **V0.5**
 
 textlocally is a lightweight local-first writing and Markdown file management app for macOS.
 
-It is designed for short-form writing: each saved note becomes a standalone Markdown file, organized by topic folders. The app keeps the writing interface small and focused while leaving the actual files readable, portable, and easy to manage with Finder, Git, or any Markdown editor.
+It is designed for short-form writing before publishing. Many thoughts are worth keeping, but not every thought is ready for a social platform. textlocally gives you a quiet local space to capture fragments, drafts, reactions, and small ideas first, so they remain readable, portable, revisitable and organized before you decide whether they should be shared or followed up.
+
+Each saved note becomes a standalone Markdown file, organized by topic folders. The app keeps the writing interface small and focused while leaving the actual files easy to manage with Finder, Git, or any Markdown editor.
 
 ## Features
 
@@ -92,6 +94,10 @@ This script creates a local unsigned app bundle. On another Mac, macOS Gatekeepe
 V0.5 is an early local prototype. It focuses on local file organization, short-form writing, Markdown preview, importing files, and basic macOS packaging.
 
 Planned future work may include stronger file-watching, richer import options, editing existing long imported files, and release signing/notarization.
+
+## Acknowledgements
+
+textlocally is inspired by social platforms, local-first Markdown tools, sidebar-based note managers, and short-form writing interfaces. It does not currently include code from those projects.
 
 ## License
 
