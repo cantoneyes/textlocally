@@ -101,4 +101,6 @@ textlocally is inspired by social platforms, local-first Markdown tools, sidebar
 
 ## License
 
-MIT License.
+textlocally V0.5 is released under the MIT License.
+
+The author reserves the right to distribute future versions under different terms, including source-available or commercial licenses.
